@@ -1,7 +1,7 @@
 # Gian Donato Granato
 
 ### 🎓 Laureato in Ingegneria Informatica
-**Cybersecurity | Artificial Intelligence | Software Development**
+**Cybersecurity | Artificial Intelligence | **
 
 ---
 
