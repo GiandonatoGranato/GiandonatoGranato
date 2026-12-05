@@ -1,17 +1,18 @@
-# Gian Donato Granato
+Gian Donato Granato
 
-### 🎓 Laureato in Ingegneria Informatica | Cybersecurity | Artificial Intelligence
+🎓 Laureato in Ingegneria Informatica | Cybersecurity | Artificial Intelligence
 
 Benvenuto nel mio profilo GitHub!
 
-Sono laureato in **Ingegneria Informatica** e nutro un forte interesse per il settore tecnologico, con particolare attenzione all'evoluzione dei sistemi informatici e alle nuove frontiere dell'innovazione digitale.
+Sono laureato in Ingegneria Informatica e nutro un forte interesse per il settore tecnologico, con particolare attenzione all'evoluzione dei sistemi informatici e alle nuove frontiere dell'innovazione digitale.
 
-Il mio interesse professionale si concentra principalmente su due ambiti:
+I miei principali interessi professionali riguardano due ambiti:
 
-- 🔐 **Cybersecurity:** sicurezza informatica, protezione delle infrastrutture digitali e affidabilità dei sistemi.
-- 🤖 **Artificial Intelligence:** intelligenza artificiale, tecnologie emergenti e sviluppo di soluzioni intelligenti.
+🔐 Cybersecurity: sicurezza informatica, protezione dei sistemi e delle infrastrutture digitali.
 
-### 🎯 Profilo professionale
+🤖 Artificial Intelligence: intelligenza artificiale, innovazione tecnologica e sviluppo di soluzioni intelligenti.
+
+🎯 Profilo professionale
 
 Considero la tecnologia uno strumento fondamentale per affrontare problemi complessi e sviluppare soluzioni innovative.
 
@@ -19,47 +20,26 @@ Sono orientato all'apprendimento continuo, all'approfondimento delle competenze 
 
 Il mio obiettivo è consolidare il mio percorso professionale nel settore IT, contribuendo allo sviluppo di soluzioni tecnologiche e confrontandomi con nuove sfide in contesti dinamici e innovativi.
 
-### 💻 Progetti sviluppati
+💻 Progetti
 
-#### ⛽ Gestionale per distributore di carburanti
+⛽ Gestionale per distributore di carburanti
 
-Progettazione e sviluppo di un **software gestionale personalizzato per un distributore di carburanti**, realizzato sulla base delle specifiche esigenze operative e delle richieste del gestore.
+Progettazione e sviluppo di un software gestionale personalizzato, realizzato sulla base delle esigenze operative di un distributore di carburanti.
 
-Il progetto nasce con l'obiettivo di digitalizzare, centralizzare e semplificare la gestione delle attività quotidiane del distributore, attraverso strumenti dedicati al monitoraggio dei turni, alla gestione dei dati operativi e al controllo delle giacenze.
+Il progetto integra diverse funzionalità dedicate alla gestione delle attività aziendali, al monitoraggio operativo e all'automazione dei processi gestionali.
 
-**Principali funzionalità implementate:**
+Attualmente il software è in continua evoluzione, con nuove funzionalità in fase di sviluppo.
 
-- **Gestione dei turni e degli operatori:** sistema di registrazione dei turni tramite timbratura del badge da parte degli operatori.
-- **Monitoraggio dei turni:** possibilità per il gestore di consultare e monitorare i turni degli operatori e i relativi dati dei contalitri.
-- **Archivio storico:** registrazione e consultazione dello storico dei turni effettuati.
-- **Gestione fatture:** sezione dedicata all'organizzazione e alla gestione delle fatture.
-- **Controllo del livello dei serbatoi:** rilevazione del livello del carburante tramite misurazione con asta metrica, utilizzando una tabella metrica configurata per il serbatoio.
-- **Gestione automatizzata delle giacenze:** funzionalità per il calcolo automatico delle giacenze del carburante.
+🎾 Web Application – Tennis Community
 
-**Funzionalità in fase di sviluppo:**
+Progetto in fase di progettazione e sviluppo di una web application dedicata al mondo del tennis, con l'obiettivo di realizzare uno spazio digitale pensato per una community di appassionati di questo sport.
 
-- **Gestione partite IVA:** sviluppo di una sezione dedicata alla gestione delle partite IVA.
+🚀 Obiettivi professionali
 
-Il progetto rappresenta un'esperienza concreta di analisi delle esigenze operative, progettazione e sviluppo di una soluzione software personalizzata, con particolare attenzione alla digitalizzazione dei processi e all'ottimizzazione della gestione aziendale.
+Approfondire le competenze nell'ambito della Cybersecurity e dell'Intelligenza Artificiale.
 
-### 🚀 Obiettivi professionali
+Sviluppare progetti applicativi e soluzioni software.
 
-- Approfondire le competenze nell'ambito della Cybersecurity e dell'Intelligenza Artificiale.
-- Sviluppare progetti applicativi e soluzioni software.
-- Ampliare le conoscenze sulle tecnologie emergenti.
-- Entrare in contatto con realtà aziendali e professionisti del settore informatico.  metto questo
+Ampliare le conoscenze sulle tecnologie emergenti.
 
-<!--
-**GiandonatoGranato/GiandonatoGranato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Entrare in contatto con realtà aziendali e professionisti del settore informatico.
